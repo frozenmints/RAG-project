@@ -1,0 +1,10 @@
+Changed: 
+hard-coded path changed to relative path T
+documents placed inside documents folder T
+changed the instruction_prompt to include more guidance for the chatbot T
+
+
+Planned: 
+Testing it out, it didn't pull up the information asked despite it existing. We 
+might need to change the chunking strategy?
+I think we should add the documents from this course and test it with docs for AIT 614
